@@ -1,0 +1,14 @@
+.env
+venv/
+# Entornos virtuales y caché de Python
+venv/
+env/
+__pycache__/
+*.pyc
+
+# 🔴 TUS SECRETOS (¡Lo más importante!)
+.env
+
+# Base de datos local (¡No subas la BD con datos reales o de prueba!)
+*.db
+*.sqlite3

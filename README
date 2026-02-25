@@ -1,0 +1,15 @@
+# 🛒 E-Commerce Full Stack
+
+Proyecto desarrollado con React, TypeScript, Tailwind CSS y FastAPI (Python).
+
+## 🚀 Cómo ejecutar el proyecto localmente
+
+### Backend
+1. Crear entorno virtual: `python -m venv venv`
+2. Instalar dependencias: `pip install -r requirements.txt`
+3. Crear archivo `.env` basado en `.env.example`
+4. Ejecutar: `uvicorn app.main:app --reload`
+
+### Frontend
+1. Instalar dependencias: `npm install`
+2. Ejecutar: `npm run dev`
